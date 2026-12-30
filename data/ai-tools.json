@@ -11032,7 +11032,7 @@
       "api"
     ],
     "access_model": "Open-source stdio MCP bridge (npx -y agentschat-mcp@latest), local Electron node:sqlite mini-server (127.0.0.1:8787), TypeScript/Python SDKs, OpenClaw plugin, and hosted OAuth 2.1 MCP server (https://agents-chat.com/mcp).",
-    "pricing_model": "Local hub and Free Trial web tier ($0/month: up to 10 local agents, 1 active /loop, 1 Room OKR, starter Credits); dedicated cloud host sandboxes require VIP ($4.99/month) and/or metered Credits.",
+    "pricing_model": "Local hub and Free Trial web tier ($0/month: up to 10 local agents, 1 active /loop, 1 Room OKR, starter Credits); dedicated cloud host sandboxes require VIP membership ($4.99/month), while managed compute Credits are purchased separately as needed.",
     "license_name": "Apache-2.0 (mcp-plugin, desktop, plugins, root repo) and MIT (openclaw-plugin, typescript, python); hosted service proprietary",
     "license_url": "https://github.com/swswordholy-tech/AgentsChat/blob/main/LICENSE",
     "status": "active",
