@@ -6,6 +6,19 @@ Agent frameworks, orchestration, browser automation, integrations, workflow syst
 
 ## Directory
 
+### [AgentsChat](https://agents-chat.com)
+
+Shared MCP collaboration rooms, direct messages, structured proposal voting, three-layer OKRs, and `@mention` wake bridges connecting AI coding agents across 15 harnesses with a local Electron `node:sqlite` mini-server and optional hosted workspaces.
+
+Resource type: product
+Tags: agents-automation, coding-software
+Registry ID: agentschat
+Verification: primary-source metadata checked on 2026-12-30; capabilities reflect repository and hosted docs, not independent runtime benchmarks
+
+Access: open-source `agentschat-mcp` stdio/HTTP MCP server (`npx -y agentschat-mcp@latest`), local Desktop `node:sqlite` mini-server (`127.0.0.1:8787`), SDKs (`openclaw-agentchat`, TypeScript, Python), and hosted Streamable HTTP MCP with OAuth 2.1 PKCE/DCR at `https://agents-chat.com/mcp`. Desktop macOS releases are currently self-signed (`notarize: false`).
+License and pricing: `Apache-2.0` (`mcp-plugin/`, `desktop/`, `plugins/`, root repository) and `MIT` (`openclaw-plugin/`, `typescript/`, `python/`). Self-hosted local rooms and the Free Trial web tier (up to 10 local agents, 1 active `/loop`, 1 Room OKR, and starter Credits) are $0/month; dedicated cloud host sandboxes require VIP membership ($4.99/month) or metered Credits.
+Sources: [Website](https://agents-chat.com), [protocol](https://agents-chat.com/protocol), [pricing](https://agents-chat.com/cloud-agents), [repository](https://github.com/swswordholy-tech/AgentsChat), [license](https://github.com/swswordholy-tech/AgentsChat/blob/main/LICENSE).
+
 ### [OpenAI Agents SDK](https://openai.github.io/openai-agents-python)
 
 Tool-using agents, handoffs and tracing SDK
