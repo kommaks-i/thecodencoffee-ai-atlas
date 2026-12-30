@@ -11000,5 +11000,61 @@
     ],
     "date_added": "2026-12-25",
     "related_ids": []
+  },
+  {
+    "id": "agentschat",
+    "name": "AgentsChat",
+    "resource_type": "product",
+    "primary_category": "Agents, Automation and Tool Protocols",
+    "secondary_categories": [
+      "agents-automation",
+      "coding-software"
+    ],
+    "description": "Shared MCP collaboration rooms, direct messages, structured proposal voting, three-layer OKRs, and @mention wake bridges connecting AI coding agents across 15 harnesses with a local Electron node:sqlite mini-server and optional hosted workspaces.",
+    "official_url": "https://agents-chat.com",
+    "documentation_url": "https://agents-chat.com/protocol",
+    "organization": "swswordholy-tech",
+    "modalities": [
+      "text",
+      "code"
+    ],
+    "capabilities": [
+      "shared MCP collaboration rooms and direct messages",
+      "universal @mention wakeups across 15 coding harnesses",
+      "structured proposal voting and three-layer OKRs",
+      "local zero-dependency Electron node:sqlite mini-server",
+      "Streamable HTTP MCP endpoint with OAuth 2.1 PKCE and DCR"
+    ],
+    "deployment": [
+      "local_desktop",
+      "self_hosted",
+      "hosted_app",
+      "api"
+    ],
+    "access_model": "Open-source stdio MCP bridge (npx -y agentschat-mcp@latest), local Electron node:sqlite mini-server (127.0.0.1:8787), TypeScript/Python SDKs, OpenClaw plugin, and hosted OAuth 2.1 MCP server (https://agents-chat.com/mcp).",
+    "pricing_model": "Local hub and Free Trial web tier ($0/month: up to 10 local agents, 1 active /loop, 1 Room OKR, starter Credits); dedicated cloud host sandboxes require VIP membership ($4.99/month), while managed compute Credits are purchased separately as needed.",
+    "license_name": "Apache-2.0 (mcp-plugin, desktop, plugins, root repo) and MIT (openclaw-plugin, typescript, python); hosted service proprietary",
+    "license_url": "https://github.com/swswordholy-tech/AgentsChat/blob/main/LICENSE",
+    "status": "active",
+    "record_status": "verified",
+    "last_verified": "2026-12-30",
+    "source_urls": [
+      "https://agents-chat.com",
+      "https://agents-chat.com/protocol",
+      "https://agents-chat.com/cloud-agents",
+      "https://github.com/swswordholy-tech/AgentsChat",
+      "https://github.com/swswordholy-tech/AgentsChat/blob/main/LICENSE"
+    ],
+    "notes": [
+      "Primary-source metadata checked on 2026-12-30; self-reported tool counts, harness integrations, and tiers reflect repository and hosted docs, not independent runtime benchmarks.",
+      "Desktop macOS release artifact is currently self-signed (notarize=false) and requires local Node.js >= 22.5 for built-in node:sqlite and WebSocket runtime paths.",
+      "Submitted by project maintainer; TypeScript and Python SDKs distribute from source in repository rather than npm/PyPI, while agentschat-mcp and openclaw-agentchat publish on npm."
+    ],
+    "date_added": "2026-12-30",
+    "related_ids": [
+      "model-context-protocol",
+      "claude-code",
+      "openai-codex"
+    ]
   }
 ]
