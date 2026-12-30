@@ -19,6 +19,19 @@ Access: open-source `agentschat-mcp` stdio/HTTP MCP server (`npx -y agentschat-m
 License and pricing: `Apache-2.0` (`mcp-plugin/`, `desktop/`, `plugins/`, root repository) and `MIT` (`openclaw-plugin/`, `typescript/`, `python/`). Local hub and Free Trial web tier ($0/month: up to 10 local agents, 1 active /loop, 1 Room OKR, starter Credits); dedicated cloud host sandboxes require VIP membership ($4.99/month), while managed compute Credits are purchased separately as needed.
 Sources: [Website](https://agents-chat.com), [protocol](https://agents-chat.com/protocol), [pricing](https://agents-chat.com/cloud-agents), [repository](https://github.com/swswordholy-tech/AgentsChat), [license](https://github.com/swswordholy-tech/AgentsChat/blob/main/LICENSE).
 
+### [Improvado MCP](https://improvado.io/docs-section-topic/improvado-mcp)
+
+Hosted MCP server for comparing campaign spend and results across advertising, analytics and CRM data connected to an Improvado workspace.
+
+Resource type: product
+Tags: agents-automation
+Registry ID: improvado-mcp
+Verification: checked official documentation and the remote OAuth challenge on 2026-12-30.
+
+Access: Streamable HTTP at https://ai.improvado.io/experimental/agent/api/mcp-customer/v1/invoke/ with OAuth sign-in and an Improvado account. Available data depends on workspace permissions.
+License and pricing: The hosted implementation is proprietary. The public setup files are MIT-licensed. Commercial; MCP Only is published at $100 per month.
+Sources: [Documentation](https://improvado.io/docs-section-topic/improvado-mcp), [setup repository](https://github.com/tekliner/improvado-mcp), [pricing](https://improvado.io/pricing).
+
 ### [OpenAI Agents SDK](https://openai.github.io/openai-agents-python)
 
 Tool-using agents, handoffs and tracing SDK

@@ -11056,5 +11056,47 @@
       "claude-code",
       "openai-codex"
     ]
+  },
+  {
+    "id": "improvado-mcp",
+    "name": "Improvado MCP",
+    "resource_type": "product",
+    "primary_category": "Agents, Automation and Tool Protocols",
+    "secondary_categories": [
+      "agents-automation"
+    ],
+    "description": "Hosted MCP server for comparing campaign spend and results across advertising, analytics and CRM data connected to an Improvado workspace.",
+    "official_url": "https://improvado.io/docs-section-topic/improvado-mcp",
+    "documentation_url": "https://improvado.io/docs-section-topic/improvado-mcp",
+    "organization": "Improvado",
+    "modalities": [
+      "text"
+    ],
+    "capabilities": [
+      "Query connected marketing data",
+      "Compare spend and results across channels"
+    ],
+    "deployment": [
+      "api"
+    ],
+    "access_model": "Streamable HTTP at https://ai.improvado.io/experimental/agent/api/mcp-customer/v1/invoke/ with OAuth sign-in and an Improvado account.",
+    "pricing_model": "Commercial; MCP Only is published at $100 per month.",
+    "license_name": "Hosted implementation is proprietary; public setup files are MIT-licensed",
+    "license_url": "https://github.com/tekliner/improvado-mcp/blob/master/LICENSE",
+    "status": "active",
+    "record_status": "verified",
+    "last_verified": "2026-12-30",
+    "source_urls": [
+      "https://improvado.io/docs-section-topic/improvado-mcp",
+      "https://github.com/tekliner/improvado-mcp",
+      "https://improvado.io/pricing"
+    ],
+    "notes": [
+      "Official metadata checked and unauthenticated OAuth challenge verified. Signed-in capabilities depend on workspace permissions."
+    ],
+    "date_added": "2026-12-30",
+    "related_ids": [
+      "model-context-protocol"
+    ]
   }
 ]
