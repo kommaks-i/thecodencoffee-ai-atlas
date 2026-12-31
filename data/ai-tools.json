@@ -11079,8 +11079,8 @@
     "deployment": [
       "api"
     ],
-    "access_model": "Streamable HTTP at https://ai.improvado.io/experimental/agent/api/mcp-customer/v1/invoke/ with OAuth sign-in and an Improvado account.",
-    "pricing_model": "Commercial; MCP Only is published at $100 per month.",
+    "access_model": "OAuth over Streamable HTTP. Use https://ai.improvado.io/experimental/agent/api/mcp-customer/v1/invoke/ for accounts created at ai.improvado.io. Standard customers use report.improvado.io; organizations with a custom Improvado domain use that domain with the same endpoint path.",
+    "pricing_model": "Improvado's onboarding page describes Free Limited as one workspace with up to 50 MCP actions per week on connected data. The pricing page lists MCP Only at $100 per month with 300 MCP actions per week. New free signup availability was not verified.",
     "license_name": "Hosted implementation is proprietary; public setup files are MIT-licensed",
     "license_url": "https://github.com/tekliner/improvado-mcp/blob/master/LICENSE",
     "status": "active",
@@ -11089,7 +11089,8 @@
     "source_urls": [
       "https://improvado.io/docs-section-topic/improvado-mcp",
       "https://github.com/tekliner/improvado-mcp",
-      "https://improvado.io/pricing"
+      "https://improvado.io/pricing",
+      "https://improvado.io/register/talk-to-an-expert?cta=agent_run"
     ],
     "notes": [
       "Official metadata checked and unauthenticated OAuth challenge verified. Signed-in capabilities depend on workspace permissions."

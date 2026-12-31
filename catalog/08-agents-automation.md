@@ -28,9 +28,9 @@ Tags: agents-automation
 Registry ID: improvado-mcp
 Verification: checked official documentation and the remote OAuth challenge on 2026-12-30.
 
-Access: Streamable HTTP at https://ai.improvado.io/experimental/agent/api/mcp-customer/v1/invoke/ with OAuth sign-in and an Improvado account. Available data depends on workspace permissions.
-License and pricing: The hosted implementation is proprietary. The public setup files are MIT-licensed. Commercial; MCP Only is published at $100 per month.
-Sources: [Documentation](https://improvado.io/docs-section-topic/improvado-mcp), [setup repository](https://github.com/tekliner/improvado-mcp), [pricing](https://improvado.io/pricing).
+Access: OAuth over Streamable HTTP. Use https://ai.improvado.io/experimental/agent/api/mcp-customer/v1/invoke/ for accounts created at ai.improvado.io. Standard customers use report.improvado.io; organizations with a custom Improvado domain use that domain with the same endpoint path. Available data depends on workspace permissions.
+License and pricing: The hosted implementation is proprietary. The public setup files are MIT-licensed. Improvado's onboarding page describes Free Limited as one workspace with up to 50 MCP actions per week on connected data. The pricing page lists MCP Only at $100 per month with 300 MCP actions per week. New free signup availability was not verified.
+Sources: [Documentation](https://improvado.io/docs-section-topic/improvado-mcp), [setup repository](https://github.com/tekliner/improvado-mcp), [pricing](https://improvado.io/pricing), [onboarding](https://improvado.io/register/talk-to-an-expert?cta=agent_run).
 
 ### [OpenAI Agents SDK](https://openai.github.io/openai-agents-python)
 
